@@ -1,0 +1,20 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #1a1a1a;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+#gameCanvas {
+    border: 1px solid #5a4f69;
+    background-color: #58504b;
+    width: min(96vw, 96vh);
+    height: min(96vw, 96vh);
+    min-width: 200px;
+    min-height: 200px;
+} 
