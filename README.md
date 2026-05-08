@@ -20,7 +20,7 @@ A 2D top-down shooter game built with JavaScript and HTML5 Canvas. Navigate thro
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/vibe-game.git
+git clone https://github.com/force1267/vibe-game.git
 cd vibe-game
 ```
 
