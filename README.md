@@ -44,6 +44,7 @@ This will launch the game on `http://localhost:3000`
 - WASD or Arrow Keys: Move player
 - Mouse: Aim
 - Left Click: Shoot
+- I: Auto Aim
 - Space: Special ability
 - P: Pause game
 
